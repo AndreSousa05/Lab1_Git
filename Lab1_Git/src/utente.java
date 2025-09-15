@@ -73,5 +73,9 @@ public class utente {
 				+ peso + "]";
 	}
 	
-	
+	 public static double calcularIMC(double peso, double altura) {
+		double peso1 = peso/(altura*altura);
+		return peso1;
+		 
+	 }
 }
