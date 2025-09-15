@@ -78,4 +78,8 @@ public class utente {
 		return peso1;
 		 
 	 }
+	 
+	 public static double imprimir(double peso1) {
+		 return peso1;
+	 }
 }
